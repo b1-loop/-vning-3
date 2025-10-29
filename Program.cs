@@ -20,6 +20,7 @@
             talLista.ShowItems();
 
             var stringLista = new GeneriskKlass<string>();
+            //hej
         }
     }
 }
